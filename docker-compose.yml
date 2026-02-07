@@ -1,0 +1,10 @@
+services:
+  detector:
+    build: .
+    container_name: wheelchair-detector
+    environment:
+      - CONF=0.45
+      - IMGSZ=960
+    volumes:
+      - ./app/input:/app/app/input
+      - ./app/output:/app/app/output
